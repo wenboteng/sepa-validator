@@ -1,5 +1,7 @@
 # sepa-validator-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wenboteng-sepa-validator-20e53e2b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wenboteng-sepa-validator-20e53e2b)
+
 Stdio MCP server, version 0.2.1. Tools: `validate_sepa` (`POST https://checksepa.com/v1/validate`), `camt_validate` (`POST https://checksepa.com/v1/camt/validate`), and `camt_convert` (`POST https://checksepa.com/v1/camt/convert`, `format` `json` or `csv`).
 
 Input: exactly one of `file_path` (read by this process) or `xml` (the document as a string).
